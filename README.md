@@ -108,8 +108,8 @@ Auth: JWT Token
 ### Docker Setup
 
 ```bash
-git clone https://github.com/yourusername/pardong.git
-cd pardong
+git clone https://github.com/AmirmohammadHamzeh/expense_splitter_telegram_bot.git
+cd expense_splitter_telegram_bot
 docker-compose up --build
 ```
 
